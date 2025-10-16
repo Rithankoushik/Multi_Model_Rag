@@ -25,7 +25,7 @@ A Streamlit-based chatbot that combines text and image processing capabilities t
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/Rithankoushik/Multi_Model_Rag
 cd Multi_model
 ```
 
@@ -38,6 +38,7 @@ pip install -r requirements.txt
 Create a `.env` file in the project root with:
 ```
 GEMINI_API_KEY=your_gemini_api_key_here
+HF_API_TOKEN=your_huggingFace_api_key
 ```
 
 ## Usage
@@ -80,16 +81,8 @@ streamlit run app.py
    - Context-aware prompt construction
    - Response generation with Gemini
 
-## Limitations
 
-- PDF processing may not work with all PDF formats
-- Large documents may require significant processing time
-- Image processing requires sufficient memory and GPU resources
 
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
-
-## License
-
-[Add your chosen license here]
